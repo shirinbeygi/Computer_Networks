@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="map__points" id="map__points">
+	<SimpleField name="osm_id" type="string"></SimpleField>
+	<SimpleField name="barrier" type="string"></SimpleField>
+	<SimpleField name="highway" type="string"></SimpleField>
+	<SimpleField name="ref" type="string"></SimpleField>
+	<SimpleField name="address" type="string"></SimpleField>
+	<SimpleField name="is_in" type="string"></SimpleField>
+	<SimpleField name="place" type="string"></SimpleField>
+	<SimpleField name="man_made" type="string"></SimpleField>
+	<SimpleField name="other_tags" type="string"></SimpleField>
+</Schema>
+<Folder><name>map__points</name>
+  <Placemark id="map__points.1">
+	<name>داروخانه ایران</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4442702197</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3741314,35.7091978</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.2">
+	<name>داروخانه کخ</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4469439293</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Kokh pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3835757,35.7075333</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.3">
+	<name>داروخانه صداقت</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4469441489</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Sedaqat Pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3831634,35.7040921</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.4">
+	<name>دکتر معاصر</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4646764345</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3897115,35.7170986</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.5">
+	<name>Darman Pharmacy</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4729605294</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:housenumber&quot;=&gt;&quot;78&quot;,&quot;addr:postcode&quot;=&gt;&quot;1413673154&quot;,&quot;addr:street&quot;=&gt;&quot;دانش ثانی اخلاق&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:fa&quot;=&gt;&quot;دارخانهٔ درمان&quot;,&quot;opening_hours&quot;=&gt;&quot;Su-Th 09:00-22:00&quot;,&quot;phone&quot;=&gt;&quot;+98 21 8802 2870&quot;,&quot;wheelchair&quot;=&gt;&quot;no&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3893304,35.7205843</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.6">
+	<name>داروخانه شبانه‌روزی دکتر مهراندیش</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4784427986</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;ستارخان&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3766523,35.7069417</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.7">
+	<name>داروخانه دکتر شرابیانی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4784427996</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3739789,35.7093071</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.8">
+	<name>داروخانه دکتر مرتضی محمدی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4784427997</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3711465,35.7110646</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.9">
+	<name>داروخانه</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4789238521</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;بلوار تیموری&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Drug Store&quot;,&quot;opening_hours&quot;=&gt;&quot;Mo-Su 09:00-18:00&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3531285,35.7060807</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.10">
+	<name>داروخانه دکتر سیف</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4879752034</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;رودکی شمالی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;check_date&quot;=&gt;&quot;2025-11-15&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3747581,35.7038393</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.11">
+	<name>داروخانه نصرت</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">4882857702</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Nosrat Pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3747534,35.7054187</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.12">
+	<name>داروخانه مهرگان</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">5100099830</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Mehregan Pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3896096,35.7228372</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.13">
+	<name>داروخانه مرکزی جمالزاده</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">5146645523</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;جمالزاده&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Jamalzadeh Pharmacy&quot;,&quot;website&quot;=&gt;&quot;https://darukade.com/&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.386882,35.704611</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.14">
+	<name>داروخانه شبانه‌روزی ستارخان</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">5444978828</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;ستارخان&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Sattar Khan 24-Hour Pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3543635,35.7204363</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.15">
+	<name>داروخانه شبانه‌روزی عمار</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">5455722726</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;بدایار بهبودی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3693978,35.7094923</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.16">
+	<name>داروخانه شبانه‌روزی فارابی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">5763725133</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;جمالزاده شمالی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3843343,35.7108332</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.17">
+	<name>داروخانه دکتر گنجی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">6153111486</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3893492,35.7234096</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.18">
+	<name>داروخانه شکیبایی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">6312446854</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3832736,35.7101785</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.19">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">6430911786</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3724495,35.7135764</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.20">
+	<name>داروخانه بیمارستان</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">6466127940</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3805289,35.70944</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.21">
+	<name>داروخانه حاتمی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">6763875089</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.372143,35.7221345</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.22">
+	<name>داروخانه دکتر قاضی نیا داروناب</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">7739902364</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:housenumber&quot;=&gt;&quot;105&quot;,&quot;addr:postcode&quot;=&gt;&quot;1443863181&quot;,&quot;addr:street&quot;=&gt;&quot;ستارخان خیابان نیایش&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;drive_through&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;operator&quot;=&gt;&quot;MAZ&quot;,&quot;phone&quot;=&gt;&quot;+982166552974&quot;,&quot;website&quot;=&gt;&quot;daroonab.ir&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3711922,35.7190909</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.23">
+	<name>بهارمهر</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">8153717631</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3700831,35.7110657</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.24">
+	<name>داروخانه دکتر بهاور</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">8153749935</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3680712,35.7068217</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.25">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">8153772811</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3671846,35.7041361</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.26">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">8973433866</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3720451,35.7187706</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.27">
+	<name>داروخانه دکتر زهره میرزایی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">8990487698</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:housenumber&quot;=&gt;&quot;317&quot;,&quot;addr:street&quot;=&gt;&quot;فاطمی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;Mo-Th, Sa, Su 09:30-22:00&quot;,&quot;phone&quot;=&gt;&quot;+982166575336&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3861041,35.7135458</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.28">
+	<name>داروخانه دکتر بهدخت ندیمی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">9190130571</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:street&quot;=&gt;&quot;باقرخان غربی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;phone&quot;=&gt;&quot;+98 21 6656 9198&quot;,&quot;public&quot;=&gt;&quot;yes&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3744894,35.7102229</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.29">
+	<name>مجموعه زیبایی آوا</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">9417063834</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3537081,35.7205644</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.30">
+	<name>داروخانه آموزشی رازی مدد ایران</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">9466148350</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:street&quot;=&gt;&quot;نیایش&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;dispensing&quot;=&gt;&quot;yes&quot;,&quot;drive_through&quot;=&gt;&quot;yes&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;operator&quot;=&gt;&quot;بیمارستان&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3711554,35.7191293</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.31">
+	<name>داروخانه دکتر سمیه علیزاده</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">9767473834</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3861401,35.7065351</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.32">
+	<name>داروخانه حسینی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">9917235963</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3904032,35.7046528</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.33">
+	<name>داروخانه دکتر زهرا خسروی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">10979505870</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;phone&quot;=&gt;&quot;+982188961127&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3894953,35.7148845</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.34">
+	<name>داروخانه شبانه‌روزی دکتر اعتمادزاده</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">10989975909</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:street&quot;=&gt;&quot;ابوالفضل خسروی&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;drive_through&quot;=&gt;&quot;no&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3897207,35.718777</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.35">
+	<name>داروخانه شبانه‌روزی دکتر سالاری‌تبار</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11030235205</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;24/7&quot;,&quot;phone&quot;=&gt;&quot;+98 21 8609 3901&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3890028,35.7220066</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.36">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11197312213</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;operator&quot;=&gt;&quot;دکتر فخیمی&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.362953,35.7193826</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.37">
+	<name>داروخانه افشین</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11197368461</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;name:en&quot;=&gt;&quot;Afshin Pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3580398,35.7203875</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.38">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11197371898</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;operator&quot;=&gt;&quot;دکتر مرادی&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3627248,35.7201397</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.39">
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11197468112</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;wheelchair&quot;=&gt;&quot;no&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.353058,35.7206915</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.40">
+	<name>داروخانه دکتر حسن ابراهیم زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11302220698</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:street&quot;=&gt;&quot;بلوار کشاورز&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;09:00-21:00&quot;,&quot;operator&quot;=&gt;&quot;ابراهیم زاده&quot;,&quot;phone&quot;=&gt;&quot;02166563505&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3863312,35.7077509</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.41">
+	<name>داروخانه دکتر ثمینه میرعشقی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">11502988562</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3838752,35.707834</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.42">
+	<name>داروخانه دکتر مریم فیاضی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">12117937991</SimpleData>
+		<SimpleData name="other_tags">&quot;addr:city&quot;=&gt;&quot;تهران&quot;,&quot;addr:street&quot;=&gt;&quot;بلوار کشاورز&quot;,&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3837286,35.7082079</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.43">
+	<name>داروخانه دکتر شکیبایی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">12603974231</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3783383,35.7102892</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.44">
+	<name>داروخانه دکتر نیلوفر رضایی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">12794311993</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;operator&quot;=&gt;&quot;دکتر نیلوفر رضایی&quot;,&quot;phone&quot;=&gt;&quot;+982166432119&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3765166,35.7101448</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.45">
+	<name>داروخانه بیمارستان شریعتی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">12862077963</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;Mo-Su 07:00-17:00&quot;,&quot;wheelchair&quot;=&gt;&quot;no&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3861806,35.7219936</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.46">
+	<name>داروخانه دكتر هاشم زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">12909704539</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;Mo-Su 09:00-21:00&quot;,&quot;operator&quot;=&gt;&quot;دكتر هاشم زاده&quot;,&quot;phone&quot;=&gt;&quot;+982166512636&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3662075,35.7172643</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.47">
+	<name>داروخانه دکتر بهنام صداقتی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">13254181635</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;phone&quot;=&gt;&quot;+98 21 6694 6537&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.374813,35.7036161</coordinates></Point>
+  </Placemark>
+  <Placemark id="map__points.48">
+	<name>داروخانه فوق تخصصی دکتر هجرتی</name>
+	<ExtendedData><SchemaData schemaUrl="#map__points">
+		<SimpleData name="osm_id">13439373056</SimpleData>
+		<SimpleData name="other_tags">&quot;amenity&quot;=&gt;&quot;pharmacy&quot;,&quot;healthcare&quot;=&gt;&quot;pharmacy&quot;,&quot;opening_hours&quot;=&gt;&quot;08:00-20:00&quot;,&quot;phone&quot;=&gt;&quot;02166508000&quot;</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>51.3717383,35.719162</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
