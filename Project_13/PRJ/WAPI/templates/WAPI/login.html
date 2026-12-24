@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ورود</title>
+<style>
+  body { font-family: Tahoma, sans-serif; background: #f2f2f2; display: flex; justify-content: center; padding-top: 80px; }
+  form { background: #fff; padding: 24px; border-radius: 8px; width: 300px; box-shadow: 0 1px 6px #0003; }
+  input, button { width: 100%; box-sizing: border-box; padding: 8px; margin-top: 6px; }
+  label { display: block; margin-top: 12px; }
+  #result { margin-top: 14px; min-height: 22px; }
+  .ok { color: #137333; } .err { color: #b3261e; }
+</style>
+</head>
+<body>
+<form id="loginForm" novalidate>
+  <h3>ورود به سامانه</h3>
+  <label for="username">نام کاربری</label>
+  <input id="username" type="text" dir="ltr" autocomplete="username">
+  <label for="password">رمز عبور</label>
+  <input id="password" type="password" dir="ltr" autocomplete="current-password">
+  <button type="submit">ورود</button>
+  <div id="result"></div>
+</form>
+
+<script>
+// same rules as the server (the server checks again anyway)
+function validate(username, password) {
+  username = username.trim();
+  if (username === "") return "نام کاربری را وارد کنید.";
+  if (!/^[A-Za-z0-9_.]{3,30}$/.test(username))
+    return "نام کاربری باید ۳ تا ۳۰ کاراکتر و شامل حروف انگلیسی، عدد، _ یا . باشد.";
+  if (password === "") return "رمز عبور را وارد کنید.";
+  if (password.length < 4 || password.length > 64)
+    return "رمز عبور باید بین ۴ تا ۶۴ کاراکتر باشد.";
+  if (/[\s\/\\?#%]/.test(password))
+    return "رمز عبور نباید فاصله یا کاراکترهای / \\ ? # % داشته باشد.";
+  return null;
+}
+
+document.getElementById("loginForm").addEventListener("submit", async function (e) {
+  e.preventDefault();
+  const result = document.getElementById("result");
+  const username = document.getElementById("username").value.trim();
+  const password = document.getElementById("password").value;
+
+  // stop here if something is wrong
+  const error = validate(username, password);
+  if (error) { result.className = "err"; result.textContent = error; return; }
+
+  try {
+    // call the API
+    const url = "/Login/" + encodeURIComponent(username) + "/" + encodeURIComponent(password) + "/";
+    const res = await fetch(url);
+    const data = await res.json();
+    result.className = data.Success ? "ok" : "err";
+    result.textContent = data.Success ? "ورود موفق بود. خوش آمدید " + data.Username
+                                      : "ورود ناموفق: " + data.Message;
+  } catch (err) {
+    result.className = "err";
+    result.textContent = "ارتباط با سرور برقرار نشد.";
+  }
+});
+</script>
+</body>
+</html>
